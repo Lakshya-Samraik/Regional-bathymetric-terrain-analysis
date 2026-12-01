@@ -30,25 +30,6 @@ The objective of this cartographic and spatial analysis project was to visualize
 * **Bathymetry & Elevation:** GEBCO, USGS
 * **Reference & Basemap Layers:** Esri, Survey of India, OpenStreetMap contributors
 
-#### Repository Structure
-
-Show Code
-
-Hide Code
-
-Download diagram SVG
-
-ASCII
-
-├── Exports/
-│   ├── bathymetry_map.png    # High-resolution map preview
-│   └── bathymetry.pdf    # Original print-quality layout
-└── README.md                          # Project documentation
-
-Use code with caution.
-
-Copy code text to clipboard.
-
 #### Tools Used
 
 * **GIS Software:** Esri ArcGIS Pro (3D Analyst & Spatial Analyst extensions)
