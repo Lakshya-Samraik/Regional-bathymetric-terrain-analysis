@@ -27,8 +27,8 @@ The objective of this cartographic and spatial analysis project was to visualize
 
 #### Data Sources & Attribution
 
-* **Bathymetry & Elevation:** GEBCO, NOAA, NGA, NASA, CGIAR, USGS
-* **Reference & Basemap Layers:** Esri, Survey of India, OpenStreetMap contributors, Garmin, TomTom, FAO
+* **Bathymetry & Elevation:** GEBCO, USGS
+* **Reference & Basemap Layers:** Esri, Survey of India, OpenStreetMap contributors
 
 #### Repository Structure
 
