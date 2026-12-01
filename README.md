@@ -2,7 +2,7 @@
 3D Bathymetric and Elevation Terrain Analysis of the Sea Basin using ArcGIS Pro
 #### Regional Bathymetric & Elevation Terrain Analysis (3D)
 
-This repository showcases a 3D bathymetric and topographic terrain visualization of the **Arabian Sea / Laccadive Sea basin**, created in **ArcGIS Pro**. Rather than focusing on a single island, this project models the broader underwater geomorphology—capturing deep ocean basins, submarine ridges, seamounts, and coral atoll shelves across the wider region, paired with a statistical distribution of elevation and depth values. 
+This repository showcases a 3D bathymetric and topographic terrain visualization of the **Sea basin**, created in **ArcGIS Pro**. Rather than focusing on a single island, this project models the broader underwater geomorphology—capturing deep ocean basins, submarine ridges, seamounts, and coral atoll shelves across the wider region, paired with a statistical distribution of elevation and depth values. 
 
 #### Project Overview
 
